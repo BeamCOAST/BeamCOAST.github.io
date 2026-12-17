@@ -3,12 +3,14 @@
 BeamCOAST website, built with [Zensical](https://zensical.org) and deployed to
 GitHub Pages via GitHub Actions: https://beamcoast.github.io/
 
-## Local preview
+## Local development
+
+Dependencies are managed with [pixi](https://pixi.sh):
 
 ```bash
-pip install -r requirements.txt
-zensical serve
+pixi run serve   # live preview at http://localhost:8000
+pixi run build   # build the static site into ./site
+pixi run clean   # remove build output
 ```
 
-Then open http://localhost:8000. Content lives in `docs/`, configuration in
-`zensical.toml`.
+Content lives in `docs/`, site configuration in `zensical.toml`.

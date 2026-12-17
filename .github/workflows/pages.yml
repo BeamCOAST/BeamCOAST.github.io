@@ -17,14 +17,12 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    container: ghcr.io/prefix-dev/pixi:latest
     steps:
       - uses: actions/checkout@v5
       - uses: actions/configure-pages@v5
-      - uses: actions/setup-python@v5
-        with:
-          python-version: 3.x
-      - run: pip install -r requirements.txt
-      - run: zensical build --clean
+      - name: Build site
+        run: pixi run --locked build
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site

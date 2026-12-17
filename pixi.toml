@@ -1,0 +1,17 @@
+[workspace]
+name = "beamcoast-website"
+description = "BeamCOAST website built with Zensical"
+authors = ["Linus Pithan <linus.pithan@desy.de>"]
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-64", "osx-arm64", "win-64"]
+
+[dependencies]
+python = ">=3.12,<3.14"
+
+[pypi-dependencies]
+zensical = "*"
+
+[tasks]
+serve = { cmd = "zensical serve", description = "Start a live-reloading preview at http://localhost:8000" }
+build = { cmd = "zensical build --clean", description = "Build the static site into ./site" }
+clean = { cmd = "rm -rf site .cache", description = "Remove build output" }

@@ -29,3 +29,6 @@ venv/
 # Local environment / secrets
 .env
 .env.*
+
+# Pixi environments
+.pixi/
