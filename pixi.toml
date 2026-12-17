@@ -13,5 +13,6 @@ zensical = "*"
 
 [tasks]
 serve = { cmd = "zensical serve", description = "Start a live-reloading preview at http://localhost:8000" }
+serve-container = { cmd = "zensical serve --dev-addr 0.0.0.0:8000", description = "Like serve, but listen on all interfaces so a forwarded container port works" }
 build = { cmd = "zensical build --clean", description = "Build the static site into ./site" }
 clean = { cmd = "rm -rf site .cache", description = "Remove build output" }
