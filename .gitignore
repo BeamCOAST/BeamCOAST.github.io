@@ -32,3 +32,6 @@ venv/
 
 # Pixi environments
 .pixi/
+
+# temp files
+tmp/

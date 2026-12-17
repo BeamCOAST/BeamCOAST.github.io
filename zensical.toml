@@ -1,19 +1,23 @@
 [project]
 site_name = "BeamCOAST"
-site_description = "BeamCOAST website"
+site_description = "BeamCOAST – Beamline Control, Orchestration and Automation Software and Tooling. A collaboration of European photon science facilities."
 site_url = "https://beamcoast.github.io/"
-repo_url = "https://github.com/BeamCOAST/BeamCOAST.github.io"
-repo_name = "BeamCOAST/BeamCOAST.github.io"
 docs_dir = "docs"
 site_dir = "site"
 
 nav = [
   { "Home" = "index.md" },
-  { "About" = "about.md" },
+  { "Partners" = "partners.md" },
+  { "Projects" = "projects.md" },
 ]
+
+extra_css = ["stylesheets/extra.css"]
+extra_javascript = ["javascripts/background.js"]
 
 [project.theme]
 language = "en"
+logo = "assets/images/BeamCOAST-mark-blue.svg"
+favicon = "assets/images/BeamCOAST-mark-blue.svg"
 features = [
   "navigation.instant",
   "navigation.tabs",
@@ -22,12 +26,18 @@ features = [
   "content.code.copy",
 ]
 
-[[project.theme.palette]]
-scheme = "default"
-toggle.icon = "lucide/sun"
-toggle.name = "Switch to dark mode"
-
+# The first palette entry is the default: dark mode.
+# Colours are set in docs/stylesheets/extra.css (PETRA IV blue as accent).
 [[project.theme.palette]]
 scheme = "slate"
+primary = "custom"
+accent = "custom"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
