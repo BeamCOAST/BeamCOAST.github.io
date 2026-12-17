@@ -16,3 +16,16 @@ _site/
 # counterproductive to check this file into the repository.
 # Details at https://github.com/github/pages-gem/issues/768
 Gemfile.lock
+
+# Zensical build output
+site/
+.cache/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Local environment / secrets
+.env
+.env.*

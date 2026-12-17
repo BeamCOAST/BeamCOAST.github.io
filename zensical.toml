@@ -1,0 +1,33 @@
+[project]
+site_name = "BeamCOAST"
+site_description = "BeamCOAST website"
+site_url = "https://beamcoast.github.io/"
+repo_url = "https://github.com/BeamCOAST/BeamCOAST.github.io"
+repo_name = "BeamCOAST/BeamCOAST.github.io"
+docs_dir = "docs"
+site_dir = "site"
+
+nav = [
+  { "Home" = "index.md" },
+  { "About" = "about.md" },
+]
+
+[project.theme]
+language = "en"
+features = [
+  "navigation.instant",
+  "navigation.tabs",
+  "navigation.top",
+  "search.highlight",
+  "content.code.copy",
+]
+
+[[project.theme.palette]]
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
